@@ -1,0 +1,1 @@
+console.log('Affiliate landing page loaded');
